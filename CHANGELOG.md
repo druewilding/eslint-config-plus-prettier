@@ -1,5 +1,16 @@
 # Changelog
 
+## [6.0.0](https://github.com/druewilding/eslint-config-plus-prettier/compare/v5.0.0...v6.0.0) (2026-11-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* The config is now an array. Change `export default [config]` to `export default config`, or spread it in with `[...config, …]`.
+
+### Features
+
+* Report undefined names in JavaScript files ([#169](https://github.com/druewilding/eslint-config-plus-prettier/issues/169)) ([91a173f](https://github.com/druewilding/eslint-config-plus-prettier/commit/91a173f4e331e6f1b2d34840a5852e3686db0cef))
+
 ## [5.0.0](https://github.com/druewilding/eslint-config-plus-prettier/compare/v4.3.3...v5.0.0) (2026-11-17)
 
 
