@@ -31,18 +31,35 @@ Add a `eslint.config.js` file with the following:
 ```javascript
 import config from "eslint-config-plus-prettier";
 
-export default [config];
+export default config;
 ```
 
-To exclude specific folders or files from linting, add an `ignores` configuration:
+The config is an array, so to add your own settings, spread it in. For example, to exclude specific folders or files from linting, add an `ignores` configuration:
 
 ```javascript
 import config from "eslint-config-plus-prettier";
 
 export default [
-  config,
+  ...config,
   {
     ignores: ["_site/**", "build/**", "*.min.js"],
+  },
+];
+```
+
+> **Upgrading from version 5 or earlier:** the config used to be a single object, written as `[config]`. Change it to `config` or `[...config, …]`, or ESLint fails with "Unexpected array".
+
+Undefined names are errors in JavaScript files. Browser, Node.js and service worker globals are allowed. If your code uses other globals, such as test globals like `describe` without importing them, add them (with `globals` as a dev dependency of your own):
+
+```javascript
+import config from "eslint-config-plus-prettier";
+import globals from "globals";
+
+export default [
+  ...config,
+  {
+    files: ["test/**/*.js"],
+    languageOptions: { globals: globals.vitest },
   },
 ];
 ```
@@ -132,6 +149,7 @@ npm run lint:check
 - **Consistent quotes** (double quotes)
 - **Prefer const** for immutable variables
 - **Unused variable warnings** (with underscore prefix exception)
+- **Undefined names are errors** in JavaScript, like a constant whose import was removed (TypeScript checks this itself)
 
 ### Prettier Configuration
 
