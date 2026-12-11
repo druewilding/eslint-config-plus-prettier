@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.0.1](https://github.com/druewilding/eslint-config-plus-prettier/compare/v6.0.0...v6.0.1) (2026-12-11)
+
+
+### Chores
+
+* Update dependencies ([#171](https://github.com/druewilding/eslint-config-plus-prettier/issues/171)) ([b250b30](https://github.com/druewilding/eslint-config-plus-prettier/commit/b250b30f78cfafcf2d77f72247d0b23a21b11dc4))
+
 ## [6.0.0](https://github.com/druewilding/eslint-config-plus-prettier/compare/v5.0.0...v6.0.0) (2026-11-29)
 
 
